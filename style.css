@@ -81,6 +81,128 @@ animation: twinkle 4s ease-in-out infinite;
 50% { opacity: .9; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-.star { animation: none; }
-}
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    align-items: center;
+    padding-bottom: 96px;
+  }
+  
+  .hero-text {
+    flex: 1 1 520px;
+    min-width: 0;
+  }
+  
+  .hero-owl {
+    flex: 0 1 380px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  
+  .bubble {
+    margin: 0;
+    max-width: 340px;
+    background: #13151A;
+    border: 1px solid #2B2F38;
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  .owl-btn {
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 24px;
+  }
+  
+  .owl-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 6px;
+  }
+  
+  #owl {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .owl-hint {
+    margin: 0;
+    font: 500 12px 'IBM Plex Mono', monospace;
+    color: #8F8C87;
+    letter-spacing: .08em;
+  }
+  
+  .iris {
+    filter: drop-shadow(0 0 5px rgba(92, 225, 214, .85));
+  }
+  
+  .owl-figure {
+    transform-origin: 110px 222px;
+    animation: sway 7s ease-in-out infinite;
+  }
+  
+  .owl-body {
+    transform-origin: 110px 215px;
+    animation: breathe 3.6s ease-in-out infinite;
+  }
+  
+  .lid {
+    transform-box: fill-box;
+    transform-origin: 50% 0;
+    transform: scaleY(0);
+    animation: blink 6s infinite;
+  }
+  
+  .tuft-l {
+    transform-origin: 72px 56px;
+    animation: twitch-l 8s ease-in-out infinite;
+  }
+  
+  .tuft-r {
+    transform-origin: 148px 56px;
+    animation: twitch-r 8s ease-in-out .15s infinite;
+  }
+  
+  @keyframes sway {
+    0%, 100% { transform: rotate(-1.2deg); }
+    50% { transform: rotate(1.2deg); }
+  }
+  
+  @keyframes breathe {
+    0%, 100% { transform: scale(1, 1); }
+    50% { transform: scale(1.015, 1.035); }
+  }
+  
+  @keyframes blink {
+    0%, 93%, 100% { transform: scaleY(0); }
+    95% { transform: scaleY(1); }
+  }
+  
+  @keyframes twitch-l {
+    0%, 88%, 100% { transform: rotate(0); }
+    92% { transform: rotate(-12deg); }
+  }
+  
+  @keyframes twitch-r {
+    0%, 88%, 100% { transform: rotate(0); }
+    92% { transform: rotate(12deg); }
+  }
+
+  .eyes { transition: transform .12s ease-out; }
+  .owl-head {
+  transform-origin: 110px 130px;
+  transition: transform .25s ease-out;
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .star, .owl-figure, .owl-body, .lid, .tuft-l, .tuft-r { animation: none; }
+    .eyes, .owl-head { transition: none; }
+  }
