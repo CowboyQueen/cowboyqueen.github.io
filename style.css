@@ -201,8 +201,26 @@ animation: twinkle 4s ease-in-out infinite;
   transform-origin: 110px 130px;
   transition: transform .25s ease-out;
   }
-  
-  @media (prefers-reduced-motion: reduce) {
-    .star, .owl-figure, .owl-body, .lid, .tuft-l, .tuft-r { animation: none; }
-    .eyes, .owl-head { transition: none; }
+
+.wing-l { transform-origin: 62px 105px; }
+.wing-r { transform-origin: 158px 105px; }
+
+#owl.hooting .owl-head { animation: hoot .6s ease-in-out; }
+#owl.hooting .wing-l { animation: flap-l .3s ease-in-out 2; }
+#owl.hooting .wing-r { animation: flap-r .3s ease-in-out 2; }
+
+@keyframes hoot {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(-8deg); }
+  45% { transform: rotate(6deg); }
+  70% { transform: rotate(-3deg); }
+}
+
+@keyframes flap-l { 50% { transform: rotate(24deg); } }
+@keyframes flap-r { 50% { transform: rotate(-24deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+ .star, .owl-figure, .owl-body, .lid, .tuft-l, .tuft-r { animation: none; }
+ .eyes, .owl-head { transition: none; }
+ #owl.hooting .owl-head, #owl.hooting .wing-l, #owl.hooting .wing-r { animation: none; }
   }
