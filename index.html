@@ -72,5 +72,76 @@
         </div>
       </section>
   </main>
+  <section id="tamper" class="tamper">
+    <div class="section-inner">
+      <p class="eyebrow">Interactive</p>
+      <h2>Try to tamper with the evidence</h2>
+      <p class="lead">This is a real evidence record from my collector. Its SHA-256 fingerprint was recorded when it was collected. Change anything, even one letter, and watch what happens. The fingerprint is computed live in your browser.</p>
+
+      <div class="tamper-grid">
+        <div class="tamper-work">
+          <label for="evidence">evidence_20261202T161107Z.json</label>
+          <textarea id="evidence" spellcheck="false" rows="7">{
+"repository": "CowboyQueen/audit-target-demo",
+"check_id": "GH-01",
+"status": "fail",
+"detail": "Branch 'main' has no protection rules."
+}</textarea>
+          <p class="hint">Hint: try changing "fail" to "pass".</p>
+
+          <div class="fingerprints">
+            <p class="fp-label">Recorded fingerprint</p>
+            <code id="recorded-hash">calculating...</code>
+            <p class="fp-label">Current fingerprint</p>
+            <code id="current-hash">calculating...</code>
+            <div class="fp-actions">
+              <span id="status" class="pill">Verified</span>
+              <button id="restore" class="btn-ghost" type="button">Restore original</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tamper-owl">
+          <p id="tamper-bubble" class="bubble calm" role="status" aria-live="polite">Fingerprint matches. I'd sign off on this one.</p>
+        <svg id="owl-small" viewBox="0 0 220 240" width="200" height="218" aria-hidden="true">
+            <g class="owl-figure">
+              <g class="owl-body">
+                <g class="wing-l"><ellipse cx="44" cy="148" rx="22" ry="56" fill="#5E4E3C" transform="rotate(12 44 148)"/></g>
+                <g class="wing-r"><ellipse cx="176" cy="148" rx="22" ry="56" fill="#5E4E3C" transform="rotate(-12 176 148)"/></g>
+                <ellipse cx="110" cy="138" rx="72" ry="80" fill="#7A6650"/>
+                <ellipse cx="110" cy="166" rx="46" ry="50" fill="#C9B08A"/>
+                <path d="M92 152 l6 6 l6 -6 M112 152 l6 6 l6 -6 M100 172 l6 6 l6 -6 M120 172 l6 6 l6 -6 M92 192 l6 6 l6 -6 M112 192 l6 6 l6 -6" stroke="#7A6650" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M88 214 q4 9 8 0 q4 9 8 0 M116 214 q4 9 8 0 q4 9 8 0" stroke="#B8955F" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </g>
+              <g class="owl-head">
+                <path class="tuft-l" d="M62 62 L50 18 L94 50 Z" fill="#6B5A45"/>
+                <path class="tuft-r" d="M158 62 L170 18 L126 50 Z" fill="#6B5A45"/>
+                <ellipse cx="110" cy="92" rx="70" ry="54" fill="#7A6650"/>
+                <circle cx="82" cy="94" r="31" fill="#E4C9A0"/>
+                <circle cx="138" cy="94" r="31" fill="#E4C9A0"/>
+                <circle cx="82" cy="94" r="20" fill="#0A0B0E"/>
+                <circle cx="138" cy="94" r="20" fill="#0A0B0E"/>
+                <g class="eyes">
+                  <circle class="iris" cx="82" cy="94" r="14" fill="#5CE1D6"/>
+                  <circle class="iris" cx="138" cy="94" r="14" fill="#5CE1D6"/>
+                  <circle cx="82" cy="94" r="7" fill="#0A0B0E"/>
+                  <circle cx="138" cy="94" r="7" fill="#0A0B0E"/>
+                  <circle cx="78" cy="89" r="3" fill="#ECE8E1"/>
+                  <circle cx="134" cy="89" r="3" fill="#ECE8E1"/>
+                </g>
+                <ellipse class="lid" cx="82" cy="94" rx="21" ry="21" fill="#C9AE84"/>
+                <ellipse class="lid" cx="138" cy="94" rx="21" ry="21" fill="#C9AE84"/>
+                <g class="monocle">
+                  <circle cx="138" cy="94" r="26" fill="none" stroke="#B8955F" stroke-width="3.5"/>
+                  <path d="M163 102 C 176 124, 168 146, 178 168" stroke="#B8955F" stroke-width="2" stroke-dasharray="3 3" fill="none"/>
+                </g>
+                <path d="M110 104 L101 116 L110 132 L119 116 Z" fill="#B8955F"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
 </body>
 </html>
