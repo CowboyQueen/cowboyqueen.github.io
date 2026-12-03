@@ -1,0 +1,49 @@
+:root {
+    --bg: #0A0B0E;
+    --text: #ECE8E1;
+    --soft: #C9C4BC;
+    --head: #E4C9A0;
+    --accent: #5CE1D6;
+  }
+  
+  * { box-sizing: border-box; }
+  
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, sans-serif;
+  }
+  
+  .site-header, .hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 24px;
+  }
+  
+  .logo {
+    font: 700 22px 'Space Grotesk', sans-serif;
+    color: var(--head);
+    text-decoration: none;
+  }
+  
+  .eyebrow {
+    font: 500 13px 'IBM Plex Mono', monospace;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  
+  h1 {
+    font: 700 clamp(40px, 6vw, 68px)/1.05 'Space Grotesk', sans-serif;
+    color: var(--head);
+    margin: 0 0 24px;
+  }
+  
+  .lead {
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--soft);
+    max-width: 560px;
+  }
+  
