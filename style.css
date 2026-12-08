@@ -460,7 +460,7 @@ main { position: relative; }
 #owl-small.alarmed .lid { animation: none; }
 #owl-small.alarmed .owl-figure { animation: shake .35s ease-in-out 2; }
 
-/* ---------- Featured project ---------- */
+/* ---------- Projects ---------- */
 .project-card {
   display: flex;
   flex-wrap: wrap;
@@ -481,6 +481,12 @@ main { position: relative; }
 }
 
 .project-text { margin: 0; font-size: 18px; line-height: 1.6; }
+
+.project-title {
+  margin: 0;
+  font: 700 24px 'Space Grotesk', sans-serif;
+  color: var(--head);
+}
 
 .stats {
   list-style: none;
